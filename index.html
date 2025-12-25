@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+        <title>
+            Class IX-A
+        </title>
+        <style>
+            * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #0f172a;
+            color: #e5e7eb;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #020617;
+            z-index: 100;
+        }
+
+        nav a { 
+            margin-left: 30px; 
+            font-weight: 500;
+            color: #cbd5f5;
+            text-decoration: none;
+         }
+
+         nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            height:100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        .bg-video {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        section {
+            scroll-margin-top: 100px;
+            min-height: 100vh;
+            padding: 60px;
+        }
+
+        .member {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px 60px;
+        }
+
+        .member li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #020617;
+            padding: 10px 14px;
+            border-radius: 8px;
+        }
+
+        .socials a {
+            color: white;
+            font-size: 22px;
+            transition: 0.3s;
+        }
+
+        .socials a:hover {
+            color: #E4405F;
+            transform: scale(1.2);
+        }
+
+        @media (max-width: 768px) {
+        .member {
+        grid-template-columns: 1fr;
+        }
+        }
+
+        .socials a {
+            color: white;
+            font-size: 30px;
+            transition: 0.3s;
+        }
+
+        .socials a:hover {
+            color: #E4405F;
+            transform: scale(1.2);
+        }
+    
+    </style>
+    </head>
+    <body>
+
+        <header>
+            <h2>Class IX-A</h2>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#member">Member</a>
+                <a href="#contacts">Contacts</a>
+            </nav>
+        </header>
+
+        <section id="home" class="hero">
+            <video class="bg-video" autoplay muted loop playsinline>
+                <source src="bg.mp4" type="video/webm">
+                <source src="bg.mp4" type="video/mp4">
+            </video>
+            <h1>Class IX-A</h1>
+            <h3>Van Der Wijck</h3>
+        </section>
+
+        <section id="member">
+            <h2>Member</h2>
+            <p>List of class member!</p>
+
+            <ul class="member">
+    <li>
+        <span class="name">Abdul Rifat Hidayana Jaya Safti</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/rfaaattt_/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Ahmad Faidh Fatih</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/16ayyiiw/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Ahmad Fathin Pratama</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/f44thin_inhere/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Andi Naufal Putra</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/mekollah/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Ariq Nurfairuz Zaky</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/ariqwillbetter/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Dafi Izzat Khalid</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/dafizzat/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Dwiky Fauzan</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/dkyyfauzan/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Egar Syaputra</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/mekollah/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Faris Muhammad</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/faris.mhmmd27/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Fauzi Assiddiq</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/mekollah/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Furqan Alkhalifah</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/furqnnn_31/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Habib Zhafran</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/_hbibzhfran8/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Ibnu Alif</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/ibnualif.17/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Iyas Hanan</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/iysshnn/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Lutfhi Al Kahwa</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/mekollah/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Muhammad Hadi Fauzan</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/hdiifzann._/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Muhammad Afgan Putra</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/afgnndumppp._/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Muhammad Arhab</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/4trest_/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Fatrayansyah</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/mekollah/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Muhammad Hisyam Zuhair</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/mekollah/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Muhammad Kaisan</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/kaisan_kdn/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Muhammad Nabhan Rinaldi</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/mekollah/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Reza Athaillah</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/mekollah/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Muhammad Rafa</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/r4fh_jiiii1/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Rahmat Al Gifary</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/gifary_rahmt/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Rambu Raya Rabbani</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/ramnyouuu_/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Rizkullah Izzatul Nabhany</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/riorzkllhh/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Rizky Fauzan</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/fawznnahsnn._/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+
+    <li>
+        <span class="name">Uwais Al Qarni</span>
+        <span class="socials">
+            <a href="https://www.instagram.com/wwiskas._/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </span>
+    </li>
+</ul>
+
+        </section>
+        
+        <section id="contacts">
+             <h2>Contacts</h2>
+             <p>Website was made by Mekollah!</p><div class="socials"><a href="https://www.instagram.com/mekollah/" target="_blank"><i class="fa-brands fa-instagram"></i></a></div>
+             <p>Developer Note : Jika terdapat Instagram yang menuju ke Mekollah dan bukan yang seharusnya itu dikarnakan tidak diketahui instagram orang tersebut atau karena tidak berada di grup instagram</p>
+        </section>
+    </body>
+</html>
